@@ -30,7 +30,7 @@ const sections: Section[] = [
 ];
 
 /** Shown under the name in the sidebar identity card. */
-const ROLE = 'Senior UX Designer | M.S HCI & UX';
+const ROLE = 'Staff UX Designer | M.S HCI & UX';
 
 /** Mobile top-bar height. Kept in step with PageSection's scrollMarginTop. */
 export const NAV_HEIGHT = '64px';
